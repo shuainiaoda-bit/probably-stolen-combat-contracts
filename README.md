@@ -1,12 +1,47 @@
 # 深空当铺：战斗委托 / Combat Contracts
 
-作者：是大帅鸟。当前版本：0.4.18。
+作者是大帅鸟。当前版本为 0.4.23。
 
 《深空当铺：可能是偷的 / Probably Stolen》原生C#模组，包含七方悬赏、回合制战斗、装备、成长与店内自卫。
 
 - [GitHub 版本下载](https://github.com/shuainiaoda-bit/probably-stolen-combat-contracts/releases)
 - [Steam创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3834364038)
 - QQ讨论群：1129395905。欢迎在小黑盒关注「是大帅鸟」。
+
+## 0.4.23
+
+- 旧档启用模组后，打开王哥的「恩赐」，在顶部「推荐」即可找到「战斗委托」。「服务」里也可以解锁，前置是「市场委托」。
+- 补齐旧档缺失的战斗委托入口。已解锁的存档保留购买进度。
+- 修复新增委托后战斗委托无法初始化的问题。
+
+## 0.4.22
+
+革命军声望达到 20 后，军需商「钢印」会来当铺。每达到一个新档位，钢印会在下一营业日来访。买下的图纸放进本体 3D 打印机即可重复使用。
+
+| 革命军声望 | 图纸 | 单价（信用点） | 打印材料 | 打印模组 |
+| --- | --- | ---: | --- | --- |
+| 20 | 塑料弹 | 200 | 3D 打印耗材 | 基础打印机即可 |
+| 50 | 非致命弹 | 300 | 废金属 | 金属打印模组 |
+| 70 | 普通弹 | 450 | 金属锭 | 金属打印模组 |
+| 120 | 穿甲弹 | 700 | 极高纯度金属锭 | 金属打印模组＋CNC 模组 |
+
+- 塑料弹有 .22 SR、10 毫米、.45 AFP、12 号四种口径。每份在战斗中可攻击 5 次，命中和打空都会消耗一次。
+- 每张图纸标明单批用料和产量。产物槽需要容纳整批弹药。如果打印进行中产物槽被占满，腾出空间后会在下一次机器运行时交付。
+- 打印机也能制作部分枪械扩展的新弹药。对应扩展已启用时，钢印才会出售这些图纸。
+
+## 0.4.21
+
+- 杰克逊博士轮换出售小型、中型模块背包，以及注射器、医疗和通用三款挂袋。打开背包，把挂袋拖进侧槽即可使用。
+- 从「模块背包与挂袋」0.1.0 换到本版，可沿用存档里的背包、挂袋和袋中物品。安装新版后，在游戏模组管理中停用原独立版即可。同开时由独立版登记和售卖这五件物品。
+
+## 0.4.20
+
+- 提供委托栏联用接口。支持该接口的 Pen 可以在自己的委托栏显示战斗委托，接取、详情和领奖走现有战斗委托流程。
+
+## 0.4.19
+
+- 补上 MBS 神经毒气的像素贴图。黑市声望达到 100 后，可完成一次性委托「封存失窃货物」获得一罐。
+- 战斗中使用 MBS 消耗一罐和一次主行动。当前敌人接下来两个回合各损失 4 点生命，直接攻击伤害降低 20%。
 
 ## 0.4.18
 
@@ -30,19 +65,27 @@ English: The same package supports public Build26525552 and open_beta Build26772
 2. 解压，将 **CombatContracts** 文件夹放入游戏的 **Mods** 文件夹。更新时替换旧的同名文件夹，保留其他模组。
 3. 核对 **Mods/CombatContracts/manifest.xml** 与 **Mods/CombatContracts/CombatContracts.dll** 均存在，文件夹不要重复套一层。
 4. 启动游戏，在原生模组菜单启用本模组，按提示确认后完整退出并重启。
-5. 在王哥的“服务”中解锁战斗委托，前置为“市场委托”。已有存档可继续使用。
+5. 打开王哥的「恩赐」，先解锁「市场委托」，再从「推荐」或「服务」解锁「战斗委托」。已有存档可继续使用。
 
 同一个模组只保留一种安装来源。从手动版切换工坊版时，先移出本地 **Mods/CombatContracts** 副本，以免旧文件优先加载。
 
 **SHA256SUMS.txt** 提供安装包校验值。GitHub自动生成的Source code压缩包只包含仓库文档；安装请下载上述zip附件。
 
-兼容声明：**0.46D / 1.0.0.14 / 1.0.0.15**。支持全部11种官方语言。当前beta实机验收为 **Build26711633 / 1.0.0.15**；正式版接口编译通过。
+兼容声明覆盖 **0.46D、1.0.0.14、1.0.0.15 和 1.0.0.16**。支持全部 11 种官方语言。0.4.19 已通过公开版 SDK 编译和 1.0.0.16 原生扫描，实机验收结果以对应版本记录为准。
 
-停用前先返店结束战斗、处理待领物资及板甲打印，取出打印芯片，保存退出并备份。新增物品和模组进度随存档保留，重新启用可恢复。
+停用前先返店结束战斗、处理待领物资及正在打印的批次，取出打印芯片，保存退出并备份。新增物品和模组进度随存档保留，重新启用可恢复。
 
 ## English
 
-Version 0.4.18 by 是大帅鸟 for Probably Stolen. Accepted contracts appear on the first page of the night map. Combat inventory cards remain aligned in the scroll area. Under Settings → Combat Contracts, choose Always show or Show while holding Ctrl for firearm combat stats. This applies to native item tooltips and in-battle firearm tooltips.
+Version 0.4.23 by 是大帅鸟 for Probably Stolen. On existing saves, find Combat Contracts under Recommended or Services in Wang's Network. Previously purchased access carries over. This update also fixes a startup error after new contracts were added.
+
+Revolutionary quartermaster Steelstamp visits the shop starting at 20 Revolutionary reputation. He sells reusable 3D-printer blueprints for plastic, less-lethal, standard, and armor-piercing ammunition at 20/50/70/120 reputation and 200/300/450/700 credits per blueprint. Four plastic calibers are available. Each unit provides five attacks with a matching weapon. Optional expansion blueprints appear when their ammo definitions are available.
+
+Dr. Jackson stocks two modular backpacks and three pouches. Saves from Modular Backpacks & Pouches 0.1.0 retain the same item IDs and container layout. Compatible versions of Pen's commission UI can display Combat Contracts in the same panel through the board API.
+
+The MBS canister has a new inventory sprite. At 100 Black Market reputation, complete the one-time contract Seal the Stolen Cargo to earn one canister. In battle it costs one main action and causes the current enemy to lose 4 HP per turn and deal 20% less direct attack damage for two turns.
+
+Accepted contracts appear on the first page of the night map. Combat inventory cards remain aligned in the scroll area. Under Settings → Combat Contracts, choose Always show or Show while holding Ctrl for firearm combat stats.
 
 Nine new combat augments bring the total to 15. After unlocking Combat Contracts, reach 80 Augmented reputation to get a visit from Rivet. More stock unlocks at 120 and 170. The six classic augments remain available through Augmented contracts.
 
@@ -50,7 +93,7 @@ Nine new combat augments bring the total to 15. After unlocking Combat Contracts
 2. Extract **CombatContracts** into the game's **Mods** folder. Replace the old folder when updating and keep other mods.
 3. Check that **Mods/CombatContracts/manifest.xml** and **Mods/CombatContracts/CombatContracts.dll** exist without an extra nested folder.
 4. Enable the mod through the native Mod menu, confirm any prompt, then fully exit and restart.
-5. Unlock Marketplace Requests, then Combat Contracts in Wang's Services. Existing saves are supported.
+5. Open Wang's Network and unlock Marketplace Requests. Then select Combat Contracts under Recommended or Services. Existing saves are supported.
 
 Use one installation source for this mod. Remove the local **Mods/CombatContracts** copy when switching to Workshop, so an older manual copy cannot take priority.
 
@@ -58,4 +101,4 @@ Use one installation source for this mod. Remove the local **Mods/CombatContract
 
 Declared game versions: **0.46D / 1.0.0.14 / 1.0.0.15**. Native game tests used **open_beta Build26711633 / 1.0.0.15**; stable-version compilation also passed.
 
-Before disabling, return to the shop, finish combat, collect supplies, resolve armor printing, remove the printing chip, save, exit and back up. Mod items and progress remain in the save and can be restored by re-enabling.
+Before disabling, return to the shop, finish combat, collect supplies, finish active print batches, remove the printing chip, save, exit, and back up. Mod items and progress remain in the save and can be restored by re-enabling.
