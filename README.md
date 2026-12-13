@@ -1,12 +1,16 @@
 # 深空当铺：战斗委托 / Combat Contracts
 
-作者是大帅鸟。当前版本为 0.4.23。
+作者是大帅鸟。当前版本为 0.4.24，适配 Junker 更新（1.0.1.5 / Build 27316719）。
 
 《深空当铺：可能是偷的 / Probably Stolen》原生C#模组，包含七方悬赏、回合制战斗、装备、成长与店内自卫。
 
 - [GitHub 版本下载](https://github.com/shuainiaoda-bit/probably-stolen-combat-contracts/releases)
 - [Steam创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3834364038)
 - QQ讨论群：1129395905。欢迎在小黑盒关注「是大帅鸟」。
+
+## 0.4.24
+
+更新后请在游戏模组菜单确认文件访问权限，再完整重启。战斗存档历史补丁需要此权限。
 
 ## 0.4.23
 
