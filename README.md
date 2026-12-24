@@ -1,6 +1,6 @@
 # 深空当铺：战斗委托 / Combat Contracts
 
-作者是大帅鸟。当前版本为 0.4.24，适配 Junker 更新（1.0.1.5 / Build 27316719）。
+作者是大帅鸟。战斗委托 0.4.25 适用于游戏 1.0.2.2（Build 27617545）。
 
 《深空当铺：可能是偷的 / Probably Stolen》原生C#模组，包含七方悬赏、回合制战斗、装备、成长与店内自卫。
 
@@ -8,9 +8,13 @@
 - [Steam创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3834364038)
 - QQ讨论群：1129395905。欢迎在小黑盒关注「是大帅鸟」。
 
-## 0.4.24
+## 0.4.25
 
-更新后请在游戏模组菜单确认文件访问权限，再完整重启。战斗存档历史补丁需要此权限。
+战斗进度由游戏自动保存，模组无需申请文件读写权限。连续自动保存会更新最近的自动档。**想保留战前回退点，请在出发前手动保存。**
+
+更新前请备份存档。若仍看到文件权限提示，请核对模组版本，并检查 Mods 目录里是否还有旧副本。
+
+游戏 1.0.1.5、1.0.0.14 至 1.0.0.16 和 0.46D 请使用 [0.4.24](https://github.com/shuainiaoda-bit/probably-stolen-combat-contracts/releases/tag/v0.4.24)。旧版仍会请求文件权限。
 
 ## 0.4.23
 
@@ -65,23 +69,23 @@ English: The same package supports public Build26525552 and open_beta Build26772
 
 ## 下载和安装
 
-1. 退出游戏并备份存档。打开要安装的版本对应的 **CombatContracts** ZIP 文件。
+1. 退出游戏并备份存档。打开要安装的版本对应的 **CombatContracts-0.4.25.zip** 文件。
 2. 解压，将 **CombatContracts** 文件夹放入游戏的 **Mods** 文件夹。更新时替换旧的同名文件夹，保留其他模组。
 3. 核对 **Mods/CombatContracts/manifest.xml** 与 **Mods/CombatContracts/CombatContracts.dll** 均存在，文件夹不要重复套一层。
-4. 启动游戏，在原生模组菜单启用本模组，按提示确认后完整退出并重启。
+4. 启动游戏，在原生模组菜单启用本模组，完整退出并重启。
 5. 打开王哥的「恩赐」，先解锁「市场委托」，再从「推荐」或「服务」解锁「战斗委托」。已有存档可继续使用。
 
 同一个模组只保留一种安装来源。从手动版切换工坊版时，先移出本地 **Mods/CombatContracts** 副本，以免旧文件优先加载。
 
 **SHA256SUMS.txt** 提供安装包校验值。GitHub自动生成的Source code压缩包只包含仓库文档；安装请下载上述zip附件。
 
-兼容声明覆盖 **0.46D、1.0.0.14、1.0.0.15 和 1.0.0.16**。支持全部 11 种官方语言。0.4.19 已通过公开版 SDK 编译和 1.0.0.16 原生扫描，实机验收结果以对应版本记录为准。
+本版支持游戏 1.0.2.2 的全部 11 种官方语言。
 
 停用前先返店结束战斗、处理待领物资及正在打印的批次，取出打印芯片，保存退出并备份。新增物品和模组进度随存档保留，重新启用可恢复。
 
 ## English
 
-Version 0.4.23 by 是大帅鸟 for Probably Stolen. On existing saves, find Combat Contracts under Recommended or Services in Wang's Network. Previously purchased access carries over. This update also fixes a startup error after new contracts were added.
+Combat Contracts 0.4.25 by 是大帅鸟 for Probably Stolen 1.0.2.2. Combat now uses the game's autosave and requires no Files permission. Each autosave replaces the previous one. **Save manually before departure to keep a pre-battle restore point.** For game versions 1.0.1.5, 1.0.0.14 through 1.0.0.16 and 0.46D, use [0.4.24](https://github.com/shuainiaoda-bit/probably-stolen-combat-contracts/releases/tag/v0.4.24), which requires Files permission.
 
 Revolutionary quartermaster Steelstamp visits the shop starting at 20 Revolutionary reputation. He sells reusable 3D-printer blueprints for plastic, less-lethal, standard, and armor-piercing ammunition at 20/50/70/120 reputation and 200/300/450/700 credits per blueprint. Four plastic calibers are available. Each unit provides five attacks with a matching weapon. Optional expansion blueprints appear when their ammo definitions are available.
 
@@ -93,16 +97,16 @@ Accepted contracts appear on the first page of the night map. Combat inventory c
 
 Nine new combat augments bring the total to 15. After unlocking Combat Contracts, reach 80 Augmented reputation to get a visit from Rivet. More stock unlocks at 120 and 170. The six classic augments remain available through Augmented contracts.
 
-1. Exit the game and back up your saves. Open the **CombatContracts** ZIP for the version you want to install. [GitHub releases](https://github.com/shuainiaoda-bit/probably-stolen-combat-contracts/releases)
+1. Exit the game and back up your saves. Open **CombatContracts-0.4.25.zip**. [GitHub releases](https://github.com/shuainiaoda-bit/probably-stolen-combat-contracts/releases)
 2. Extract **CombatContracts** into the game's **Mods** folder. Replace the old folder when updating and keep other mods.
 3. Check that **Mods/CombatContracts/manifest.xml** and **Mods/CombatContracts/CombatContracts.dll** exist without an extra nested folder.
-4. Enable the mod through the native Mod menu, confirm any prompt, then fully exit and restart.
+4. Enable the mod through the native Mod menu, then fully exit and restart.
 5. Open Wang's Network and unlock Marketplace Requests. Then select Combat Contracts under Recommended or Services. Existing saves are supported.
 
 Use one installation source for this mod. Remove the local **Mods/CombatContracts** copy when switching to Workshop, so an older manual copy cannot take priority.
 
 **SHA256SUMS.txt** contains the installer checksum. GitHub's automatic Source code archives contain repository documentation; use the zip asset above to install.
 
-Declared game versions: **0.46D / 1.0.0.14 / 1.0.0.15**. Native game tests used **open_beta Build26711633 / 1.0.0.15**; stable-version compilation also passed.
+Tested on game version 1.0.2.2, Steam Build 27617545.
 
 Before disabling, return to the shop, finish combat, collect supplies, finish active print batches, remove the printing chip, save, exit, and back up. Mod items and progress remain in the save and can be restored by re-enabling.
